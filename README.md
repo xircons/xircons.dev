@@ -28,4 +28,4 @@ Project cards and case studies live in `src/data/projects.ts`. Site-wide metadat
 
 - `npm run build`: production build
 - `npm run start`: serve the production build
-- `npm run lint`: run ESLint
+- `npm run lint`: run ESLint   ห่ก้
